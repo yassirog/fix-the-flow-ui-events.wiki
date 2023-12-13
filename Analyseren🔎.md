@@ -1,0 +1,1 @@
+We moesten knoppen laten functioneren met verschillende eventListeners. Je moest er minimaal 10 hebben, dus heb ik ook minimaal 10 knoppen werkend gemaakt met bij alle knoppen verschillende eventListeners. 
