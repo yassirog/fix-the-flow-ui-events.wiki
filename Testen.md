@@ -1,0 +1,1 @@
+Ik heb getest door middel van console.log() te gebruiken om te testen of mijn eventListeners wel werkte. Los van de console.log() gebruikte ik ook gewoon mijn eigen muis om te testen of iets werkte.
