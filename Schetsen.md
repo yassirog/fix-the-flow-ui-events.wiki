@@ -1,0 +1,1 @@
+Er viel voor mij niks te schetsen, omdat er al een layout is gemaakt door de opdrachtgever zelf. Ik heb deze gewoon gelaten hoe het is en bij alle knoppen eventListeners gezet.
