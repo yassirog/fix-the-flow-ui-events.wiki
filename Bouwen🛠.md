@@ -14,4 +14,5 @@ Ik heb 10 verschillende eventListeners gebruikt, namelijk:
 Ik zal een voorbeeld laten zien van de laatste en dat is keypress:
 De HTML:
 ```html
-      <a href="#frontend">Frontend</a>```
+      <a href="#frontend">Frontend</a>
+```
